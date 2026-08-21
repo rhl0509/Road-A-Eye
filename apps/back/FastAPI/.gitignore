@@ -1,0 +1,10 @@
+# 자격증명 — `.env` 한 줄로는 `.env.backup-*` 가 막히지 않는다. 변형까지 차단.
+.env
+.env.*
+!env.example
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+captures/
